@@ -10,6 +10,11 @@ include 'include/header.php' ?>
     <!-- <figure class="main_banner_logo">
         <img src="images/banner-logo.png" alt="image" class="img-fluid">
     </figure> -->
+    <div class="hero-bg-video">
+        <video class="video inline" width="100%" loop="" autoplay="" muted="">
+            <source src="video/banner-1.mp4" type="video/mp4">
+        </video>
+    </div>
     <div class="swiper-container homeSlider">
         <div class="swiper-wrapper">
             <div class="swiper-slide">
@@ -17,9 +22,9 @@ include 'include/header.php' ?>
                     <div class="row">
                         <div class="col-lg-7">
                             <div class="slideOne text-white">
-                                <h1 class="mainHeading text-white">Unleash Your Inner Diva</h1>
+                                <h1 class="mainHeading text-white">Where Luxury Meets Lifestyle</h1>
                                 <p>
-                                    Shop the latest in luxury fashion, timeless accessories, and beauty essentials.
+                                    Handcrafted bags, modern fashion, and accessories — designed for the bold and beautiful.
                                 </p>
                                 <div class="btn-group">
                                     <a href="" class="themeBtn">Shop New Arrivals</a>
@@ -35,9 +40,9 @@ include 'include/header.php' ?>
                     <div class="row">
                         <div class="col-lg-7">
                             <div class="slideOne text-white">
-                                <h1 class="mainHeading text-white">Unleash Your Inner Diva</h1>
+                                <h1 class="mainHeading text-white">Style That Speaks for You</h1>
                                 <p>
-                                    Shop the latest in luxury fashion, timeless accessories, and beauty essentials.
+                                     Sleek bags, iconic designs, and fashion-forward pieces for your unique journey.
                                 </p>
                                 <div class="btn-group">
                                     <a href="" class="themeBtn">Shop New Arrivals</a>
@@ -53,9 +58,9 @@ include 'include/header.php' ?>
                     <div class="row">
                         <div class="col-lg-7">
                             <div class="slideOne text-white">
-                                <h1 class="mainHeading text-white">Unleash Your Inner Diva</h1>
+                                <h1 class="mainHeading text-white"><span class="main-heading--bg">Own the Look.</span> Own the Moment.</h1>
                                 <p>
-                                    Shop the latest in luxury fashion, timeless accessories, and beauty essentials.
+                                    Premium bags and fashion made to empower — because confidence is always in style.
                                 </p>
                                 <div class="btn-group">
                                     <a href="" class="themeBtn">Shop New Arrivals</a>
@@ -69,13 +74,13 @@ include 'include/header.php' ?>
         </div>
         <div class="swiper-pagination"></div>
     </div>
-    <div class="modern">
+    <!-- <div class="modern">
         <h2>modern</h2>
-    </div>
-    <a href="#" class="mouse"><img src="images/mouse.png" class="img-fluid" alt=""></a>
+    </div> -->
+    <a href="#earingSec" class="mouse"><img src="images/mouse.png" class="img-fluid" alt=""></a>
 </section>
 
-<section class="earingSec">
+<section class="earingSec" id="earingSec">
     <div class="container">
         <div class="freshHeading">
             <h2 class="mainHeading text-center mb-4" data-aos="fade-up">What’s Your Style Today?</h2>
@@ -190,12 +195,12 @@ include 'include/header.php' ?>
 </section>
 
 <section class="storySec">
-    <div class="container">
+    <div class="container-fluid p-0">
         <div class="row align-items-center">
-            <div class="col-md-6">
+            <div class="col-md-7">
                 <div class="storyText">
                     <h4>About Us</h4>
-                    <h2 class="mainHeading">DIVA – Your Gateway to the World of Luxury</h2>
+                    <h2 class="mainHeading color-white">DIVA – Your Gateway to the World of Luxury</h2>
                     <p>
                         We at Diva are your ultimate destination for luxury. Since our inception in 2017, Diva has
                         been dedicated to bringing you the finest, 100% authentic luxury brands imported directly
@@ -213,20 +218,20 @@ include 'include/header.php' ?>
                         shop with Diva, you can be confident that you are receiving genuine products sourced from
                         the most reputable fashion capitals of the world.
                     </p>
-                    <p>
+                    <!-- <p>
                         Customer satisfaction is at the heart of everything we do. Our dedicated team is always here
                         to assist you, offering personalized service to help you find exactly what you’re looking
                         for. We are proud of our loyal customer base and strive to exceed their expectations with
                         every interaction.
-                    </p>
-                    <h5>
+                    </p> -->
+                    <h5 class="color-white">
                         Thank you for choosing Diva. We look forward to helping you discover the luxury you deserve.
                     </h5>
                 </div>
             </div>
-            <div class="col-md-6">
+            <div class="col-md-5">
                 <figure class="story_img" data-aos="fade-up">
-                    <img src="images/story1.jpg" class="img-fluid" alt="">
+                    <img src="images/story2.jpg" class="img-fluid" alt="">
                 </figure>
             </div>
         </div>
@@ -293,7 +298,7 @@ include 'include/header.php' ?>
             </div>
             <div class="swiper-button-next"></div>
             <div class="swiper-button-prev"></div>
-        </div>        
+        </div>
     </div>
 </section>
 
@@ -307,6 +312,11 @@ include 'include/header.php' ?>
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img1.webp" class="img-fluid" alt="">
                         </a>
@@ -326,6 +336,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img2.webp" class="img-fluid" alt="">
                         </a>
@@ -345,6 +360,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img3.webp" class="img-fluid" alt="">
                         </a>
@@ -364,6 +384,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img4.webp" class="img-fluid" alt="">
                         </a>
@@ -386,6 +411,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img5.webp" class="img-fluid" alt="">
                         </a>
@@ -405,6 +435,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img6.webp" class="img-fluid" alt="">
                         </a>
@@ -424,6 +459,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img7.webp" class="img-fluid" alt="">
                         </a>
@@ -443,6 +483,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img8.webp" class="img-fluid" alt="">
                         </a>
@@ -462,6 +507,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img9.webp" class="img-fluid" alt="">
                         </a>
@@ -484,6 +534,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img10.webp" class="img-fluid" alt="">
                         </a>
@@ -503,6 +558,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img11.webp" class="img-fluid" alt="">
                         </a>
@@ -523,6 +583,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img12.webp" class="img-fluid" alt="">
                         </a>
@@ -607,34 +672,42 @@ include 'include/header.php' ?>
         <div class="row">
             <div class="col-md-3">
                 <div class="serviceWrap" data-aos="fade-up">
+                    <a href="">
                     <figure>
                         <img src="images/service1.jpg" class="img-fluid" alt="">
                         <h4 class="secHeading text-white">Women</h4>
                     </figure>
+                    </a>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="serviceWrap" data-aos="fade-up">
+                    <a href="">
                     <figure>
                         <img src="images/shop-img2.jpg" class="img-fluid" alt="">
                         <h4 class="secHeading text-white">Men</h4>
                     </figure>
+                    </a>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="serviceWrap" data-aos="fade-up">
+                    <a href="">
                     <figure>
                         <img src="images/shop-img3.jpg" class="img-fluid" alt="">
                         <h4 class="secHeading text-white">Kids</h4>
                     </figure>
+                    </a>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="serviceWrap" data-aos="fade-up">
+                    <a href="">
                     <figure>
                         <img src="images/shop-img4.webp" class="img-fluid" alt="">
                         <h4 class="secHeading text-white">Gifts</h4>
                     </figure>
+                    </a>
                 </div>
             </div>
         </div>
@@ -651,6 +724,11 @@ include 'include/header.php' ?>
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img12.webp" class="img-fluid" alt="">
                         </a>
@@ -673,6 +751,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img11.webp" class="img-fluid" alt="">
                         </a>
@@ -696,6 +779,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img10.webp" class="img-fluid" alt="">
                         </a>
@@ -718,6 +806,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img9.webp" class="img-fluid" alt="">
                         </a>
@@ -740,6 +833,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img8.webp" class="img-fluid" alt="">
                         </a>
@@ -762,6 +860,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img7.webp" class="img-fluid" alt="">
                         </a>
@@ -784,6 +887,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img6.webp" class="img-fluid" alt="">
                         </a>
@@ -806,6 +914,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img1.webp" class="img-fluid" alt="">
                         </a>
@@ -828,6 +941,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img5.webp" class="img-fluid" alt="">
                         </a>
@@ -850,6 +968,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img4.webp" class="img-fluid" alt="">
                         </a>
@@ -872,6 +995,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img3.webp" class="img-fluid" alt="">
                         </a>
@@ -894,6 +1022,11 @@ include 'include/header.php' ?>
                 </div>
                 <div class="swiper-slide">
                     <div class="product_card">
+                        <div class="whishlist">
+                            <a href="" class="whishlist_icon">
+                                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                            </a>
+                        </div>
                         <a href="" class="product_card_img">
                             <img src="images/product-img2.webp" class="img-fluid" alt="">
                         </a>

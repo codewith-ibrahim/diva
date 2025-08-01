@@ -69,7 +69,7 @@
                                 <div class="mega-content">
                                     <div class="mega-column">
                                         <h4>Clothing</h4>
-                                        <a href="#">Active & Workout</a>
+                                        <a href="product-page.php">Active & Workout</a>
                                         <a href="#">Blazers</a>
                                         <a href="#">Cashmere</a>
                                         <a href="#">Coats & Jackets</a>
@@ -116,8 +116,8 @@
                                         <a href="#">Veronica Beard</a>
                                     </div>
                                     <div class="mega-column mega-image">
-                                        <img src="images/bride.jpg" alt="Bride to Be">
-                                        <p>Bride to Be</p>
+                                        <img src="images/mega-nav-image.png" alt="Casual Bag">
+                                        <p>Casual Bag</p>
                                     </div>
                                 </div>
                             </div>
